@@ -1,0 +1,14 @@
+node_modules/
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+*.hprof
+*.keystore
+!debug.keystore
+.DS_Store
+*.log
+.metro-health-check*
+.env
+.env.*

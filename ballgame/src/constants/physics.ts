@@ -1,0 +1,12 @@
+export const GRAVITY_Y = 1;
+export const DEFAULT_RESTITUTION = 0.8;
+export const DEFAULT_FRICTION = 0.01;
+export const DEFAULT_FRICTION_AIR = 0.01;
+export const BALL_RADIUS = 15;
+export const MAX_BALLS = 20;
+export const WALL_THICKNESS = 20;
+export const TARGET_RADIUS = 30;
+export const OBSTACLE_WIDTH = 80;
+export const OBSTACLE_HEIGHT = 20;
+export const POINTS_PER_TARGET = 10;
+export const LAUNCH_ZONE_HEIGHT = 0.15; // top 15% of arena is launch zone
